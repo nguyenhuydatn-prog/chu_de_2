@@ -1,0 +1,7 @@
+
+path: 'C:/Users/Quoc Anh/Tài liệu/chu_de_2/classroom_dataset'  # Trỏ thẳng tới thư mục gốc dataset
+train: images/train
+val: images/train 
+names:
+  0: Tap_trung
+  1: Mat_tap_trung
